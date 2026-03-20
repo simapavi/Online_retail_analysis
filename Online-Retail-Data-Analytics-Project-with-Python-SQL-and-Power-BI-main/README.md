@@ -1,6 +1,3 @@
-# Online-Retail-Data-Analytics-Project-with-Python-SQL-and-Power-BI
-![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)
-
 ## Introduction
 
 This project explores a full data pipeline using **Python**, **SQL**, and **Power BI**, starting from raw data and ending with an interactive dashboard.  
@@ -312,7 +309,5 @@ More than just a technical exercise, this project represents a real shift in how
 
 ---
 
-## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
